@@ -1,0 +1,16 @@
+可以执行以下操作把代码推到git仓库
+    git remote add origin git@192.168.11.202:low-code/vibe-coding/hc_dao_vibe_algorithm.git
+
+    git fetch origin
+
+    git push origin develop
+
+    git checkout -B develop
+
+    git add .
+
+    git commit -m "feat: 新架构代码"
+
+    git push -f origin develop
+
+--------------------

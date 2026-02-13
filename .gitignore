@@ -1,0 +1,18 @@
+# 忽略 .idea 目录下所有内容
+.idea/
+
+# 保留 datasets 文件夹，但忽略里面所有内容
+/machine_learning_lab/datasets/*
+
+# pytorch模型权重文件
+*.pth
+*.pt
+*.h5
+*.bin
+
+# 忽略所有 .log 后缀的日志文件
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
