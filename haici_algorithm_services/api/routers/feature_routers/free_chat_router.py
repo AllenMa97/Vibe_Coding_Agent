@@ -7,7 +7,7 @@ from haici_algorithm_services.core.services.feature_services.free_chat_service i
 router = APIRouter(prefix="/api/v1/feature/free_chat", tags=["闲聊器"])
 service = FreeChatService()
 
-@router.post("/chat", response_model=FreeChatResponse)
+@router.post("/chat.css", response_model=FreeChatResponse)
 async def chat(request: FreeChatRequest):
     result = await service.chat(request)
     return result

@@ -10,11 +10,11 @@ class FreeChatRequest(BaseRequest):
 
 class FreeChatResponseData(BaseModel):
     chat_response: str = Field(..., description="闲聊对话回复")
-    response_type: str = Field("chat", description="回复类型：chat/remind/error")
+    response_type: str = Field("chat.css", description="回复类型：chat.css/remind/error")
     recommend_questions: Optional[List[str]] = Field([], description="推荐后续问题")
 
 class FreeChatResponse(BaseResponse[FreeChatResponseData]):
     code: int = Field(200)
-    msg: str = Field("free chat response success")
+    msg: str = Field("free chat.css response success")
 
 

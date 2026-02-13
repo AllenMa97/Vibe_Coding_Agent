@@ -6,7 +6,7 @@ CHITCHAT_RULES = """
 输出格式（JSON）：
 {
   "chat_response": "字符串 | 闲聊对话回复",
-  "response_type": "字符串 | 回复类型：chat/remind/error",
+  "response_type": "字符串 | 回复类型：chat.css/remind/error",
   "recommend_questions": "字符串列表List[str] | 推荐后续问题",
 }
 """

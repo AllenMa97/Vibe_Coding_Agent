@@ -1,0 +1,56 @@
+/* 主题变量定义 */
+:root {
+    /* 浅色主题 */
+    --primary-color: #409eff;
+    --primary-gradient: linear-gradient(135deg, #409eff 0%, #66b1ff 100%);
+    --bg-color: #f5f7fa;
+    --chat-bg: #ffffff;
+    --user-msg-bg: #409eff;
+    --ai-msg-bg: #e8f4ff;
+    --text-color: #303133;
+    --text-light: #909399;
+    --border-color: #e5e7eb;
+    --input-bg: #f9fafc;
+    --shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.dark-mode {
+    /* 深色主题 */
+    --primary-color: #66b1ff;
+    --primary-gradient: linear-gradient(135deg, #66b1ff 0%, #409eff 100%);
+    --bg-color: #1e1e2f;
+    --chat-bg: #2d2d3f;
+    --user-msg-bg: #409eff;
+    --ai-msg-bg: #383850;
+    --text-color: #e5e7eb;
+    --text-light: #9ca3af;
+    --border-color: #4b5563;
+    --input-bg: #383850;
+    --shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* 主题切换按钮 */
+.theme-switch {
+    width: 40px;
+    height: 22px;
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 11px;
+    position: relative;
+    cursor: pointer;
+}
+
+.theme-switch::after {
+    content: "";
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background-color: white;
+    top: 2px;
+    left: 2px;
+    transition: left 0.3s ease;
+}
+
+.theme-switch.active::after {
+    left: 20px;
+}
